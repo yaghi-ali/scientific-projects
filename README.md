@@ -56,4 +56,4 @@ See [VALIDATION.md](VALIDATION.md) for actual checks and [CONTRIBUTING.md](CONTR
 
 References: [SciPy special functions](https://docs.scipy.org/doc/scipy/reference/special.html), [Brent root solver](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html), [Optiwave fibre-mode guide](https://optiwave.com/optifiber-manuals/optical-fiber-fiber-modes/).
 
-Ali Yaghi · [OptiIA Consulting](https://www.optiia-consulting.fr) · contact@optiia-consulting.fr
+Ali Yaghi
